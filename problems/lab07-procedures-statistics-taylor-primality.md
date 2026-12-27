@@ -35,7 +35,7 @@ $$x_i = x_{i-1} + 2x_{i-2} + 3x_{i-3} \qquad (i \ge 3)$$
 
 ## Section 4: Differential Operator `D` & Maclaurin Polynomials (`f5`, `f6`) (20 pts)
 
-1. **(10 pts) Part (a) — $k$-th Derivative at Zero (`f5`):**
+1. **(10 pts) Part (a) — $`k`$-th Derivative at Zero (`f5`):**
    Write a procedure `f5(f, k)` that returns `D[1$k](f)(0)`.
    - Define `f := x -> log(x + 1);` and evaluate `f5(f, 1)` and `f5(f, 2)`.
 2. **(10 pts) Part (b) — Degree-$n$ Maclaurin Polynomial (`f6`):**

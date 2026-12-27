@@ -14,7 +14,14 @@
 
 1. **(7 pts)** Write a procedure `f1(A)` using `RowDimension(A)` and `ColumnDimension(A)` that scans each column `i` from top to bottom (`j = 1 .. rd`), appends the row index `j` of the **first** nonzero entry `A[j, i] <> 0` to a sequence `L`, exits the inner loop immediately with `break`, and returns `[L]`.
 2. **(3 pts)** Test `f1(A)` on:
-   $$A = \begin{bmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 1 & 1 & 0 \end{bmatrix}$$
+
+$$
+A = \begin{bmatrix}
+0 & 1 & 0 \\
+0 & 0 & 1 \\
+1 & 1 & 0
+\end{bmatrix}
+$$
 
 ## Section 2: Last Nonzero Entry per Column (`f2`) (10 pts)
 

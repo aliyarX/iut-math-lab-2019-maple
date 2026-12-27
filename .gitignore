@@ -1,0 +1,18 @@
+# Maple temporary & compiled repository files
+*.bak
+*.m
+*.mla
+*.ind
+*.lib
+*.hdb
+*.help
+*_MAS.mw
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/

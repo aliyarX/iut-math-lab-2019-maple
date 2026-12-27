@@ -1,5 +1,5 @@
 # ==============================================================================
-# Lab 15: Array Bounds, Prime Factorization, Recursive Determinant, Matrix Row
+# Final Exam: Array Bounds, Prime Factorization, Recursive Determinant, Matrix Row
 #         Operations & Nested-List Aggregations
 # Source: worksheets/lab15-arrays-factorization-determinant-nested-lists.mw
 #         (Maple 17.0)

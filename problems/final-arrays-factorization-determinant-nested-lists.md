@@ -1,4 +1,4 @@
-# Lab 15: Array Bounds, Prime Factorization, Recursive Determinant, Matrix Row Ops & Nested-List Aggregations
+# Final Exam: Array Bounds, Prime Factorization, Recursive Determinant, Matrix Row Ops & Nested-List Aggregations
 
 - **Source Worksheet:** `worksheets/lab15-arrays-factorization-determinant-nested-lists.mw`
 - **Companion Script:** `scripts/lab15-arrays-factorization-determinant-nested-lists.mpl`

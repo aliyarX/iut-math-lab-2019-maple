@@ -88,16 +88,16 @@ Extend the Gaussian elimination procedure from Lab 09 into a Gauss-Jordan elimin
 
 ### Section 3
 
-* `f3(A, 1, 3, 2)` $\to$ $\begin{bmatrix}0&1&0\\0&0&1\\1&3&0\end{bmatrix}$ (row 3 becomes $[1, 1, 0] + 2[0, 1, 0] = [1, 3, 0]$).
+* `f3(A, 1, 3, 2)` $\to$ $`\begin{bmatrix}0&1&0\\0&0&1\\1&3&0\end{bmatrix}`$ (row 3 becomes $[1, 1, 0] + 2[0, 1, 0] = [1, 3, 0]$).
 
 ### Section 4
 
-* `f4(A, 1, 2)` $\to$ $\begin{bmatrix}0&0&1\\0&1&0\\1&1&0\end{bmatrix}$.
-* `f4(A, 1, 1)` $\to$ $\begin{bmatrix}0&1&0\\0&0&1\\1&1&0\end{bmatrix}$ (identity swap).
+* `f4(A, 1, 2)` $\to$ $`\begin{bmatrix}0&0&1\\0&1&0\\1&1&0\end{bmatrix}`$.
+* `f4(A, 1, 1)` $\to$ $`\begin{bmatrix}0&1&0\\0&0&1\\1&1&0\end{bmatrix}`$ (identity swap).
 
 ### Section 5
 
-* `f5(A);` $\to$ $\begin{bmatrix}1&2&3&4&5&6&7&8&9\end{bmatrix}^T$ (a $9 \times 1$ column matrix).
+* `f5(A);` $\to$ $`\begin{bmatrix}1&2&3&4&5&6&7&8&9\end{bmatrix}^T`$ (a $9 \times 1$ column matrix).
 * **Edge case:** Because the worksheet loops `i from 1 to cd` and `j from 1 to rd` while reading `A[i, j]`, passing a non-square matrix (`rd <> cd`) raises an index-out-of-bounds error. Swapping the loop bounds to `i from 1 to rd` and `j from 1 to cd` (or indexing `A[j, i]` for column-major order) fixes it for all rectangular matrices.
 
 ### Section 6
@@ -113,6 +113,6 @@ Extend the Gaussian elimination procedure from Lab 09 into a Gauss-Jordan elimin
 
 * `f8(5);` $\to$
 
-$$\begin{bmatrix} 1 & 1 & 0 & 0 & 0 \\ 1 & 1 & 1 & 0 & 0 \\ 0 & 1 & 1 & 1 & 0 \\ 0 & 0 & 1 & 1 & 1 \\ 0 & 0 & 0 & 1 & 1 \end{bmatrix}$$
+$`\begin{bmatrix} 1 & 1 & 0 & 0 & 0 \\ 1 & 1 & 1 & 0 & 0 \\ 0 & 1 & 1 & 1 & 0 \\ 0 & 0 & 1 & 1 & 1 \\ 0 & 0 & 0 & 1 & 1 \end{bmatrix}`$
 
 </details>

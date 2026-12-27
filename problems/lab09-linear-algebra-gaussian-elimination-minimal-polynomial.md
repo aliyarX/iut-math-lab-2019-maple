@@ -13,7 +13,7 @@
 ## Section 1: Built-In `LinearAlgebra` Operations (20 pts)
 
 Load `with(LinearAlgebra):` and construct the $3 \times 3$ matrix:
-$$A = \begin{bmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 9 \end{bmatrix}$$
+$`A = \begin{bmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 9 \end{bmatrix}`$
 
 Compute and record the exact output of each command:
 1. **(4 pts)** `Determinant(A);`
@@ -71,21 +71,21 @@ $$x_1 I + x_2 A + \dots + x_n A^{n-1} = -A^n.$$
 ### Section 1
 - `Determinant(A);` $\to$ `0`
 - `MinimalPolynomial(A, x);` $\to$ $x^3 - 15x^2 - 18x$
-- `CharacteristicMatrix(A, lambda);` $\to$ $\begin{bmatrix}\lambda - 1 & -2 & -3 \\ -4 & \lambda - 5 & -6 \\ -7 & -8 & \lambda - 9\end{bmatrix}$
-- `GaussianElimination(A);` $\to$ $\begin{bmatrix}1 & 2 & 3 \\ 0 & -3 & -6 \\ 0 & 0 & 0\end{bmatrix}$
-- `ReducedRowEchelonForm(A);` $\to$ $\begin{bmatrix}1 & 0 & -1 \\ 0 & 1 & 2 \\ 0 & 0 & 0\end{bmatrix}$
+- `CharacteristicMatrix(A, lambda);` $\to$ $`\begin{bmatrix}\lambda - 1 & -2 & -3 \\ -4 & \lambda - 5 & -6 \\ -7 & -8 & \lambda - 9\end{bmatrix}`$
+- `GaussianElimination(A);` $\to$ $`\begin{bmatrix}1 & 2 & 3 \\ 0 & -3 & -6 \\ 0 & 0 & 0\end{bmatrix}`$
+- `ReducedRowEchelonForm(A);` $\to$ $`\begin{bmatrix}1 & 0 & -1 \\ 0 & 1 & 2 \\ 0 & 0 & 0\end{bmatrix}`$
 
 ### Section 2
 - **Part (a):**
-  - `RowOperation(A, [1, 3], inplace = true)` swaps rows 1 and 3 **in-place**, mutating `A` to $\begin{bmatrix}7&8&9\\4&5&6\\1&2&3\end{bmatrix}$.
-  - `RowOperation(A, 3, 2)` scales row 3 by $2$, returning $\begin{bmatrix}7&8&9\\4&5&6\\2&4&6\end{bmatrix}$ without altering `A`.
-  - `RowOperation(A, [1, 3], -1)` replaces row 1 with $\text{Row}_1 + (-1)\cdot\text{Row}_3$, returning $\begin{bmatrix}6&6&6\\4&5&6\\1&2&3\end{bmatrix}$ without altering `A`.
-  - Calling `RowOperation(A, [1, 3], inplace = true)` a second time restores `A` to $\begin{bmatrix}1&2&3\\4&5&6\\7&8&9\end{bmatrix}$.
+  - `RowOperation(A, [1, 3], inplace = true)` swaps rows 1 and 3 **in-place**, mutating `A` to $`\begin{bmatrix}7&8&9\\4&5&6\\1&2&3\end{bmatrix}`$.
+  - `RowOperation(A, 3, 2)` scales row 3 by $2$, returning $`\begin{bmatrix}7&8&9\\4&5&6\\2&4&6\end{bmatrix}`$ without altering `A`.
+  - `RowOperation(A, [1, 3], -1)` replaces row 1 with $\text{Row}_1 + (-1)\cdot\text{Row}_3$, returning $`\begin{bmatrix}6&6&6\\4&5&6\\1&2&3\end{bmatrix}`$ without altering `A`.
+  - Calling `RowOperation(A, [1, 3], inplace = true)` a second time restores `A` to $`\begin{bmatrix}1&2&3\\4&5&6\\7&8&9\end{bmatrix}`$.
 - **Part (b):** Both `GaussianElimination(A)` and `Gelimination(A)` produce identical results on all five cases:
-  - Singular $3 \times 3$: $\begin{bmatrix}1&2&3\\0&-3&-6\\0&0&0\end{bmatrix}$
-  - Zero-pivot $3 \times 3$: $\begin{bmatrix}1&2&3\\0&-6&-12\\0&0&-6\end{bmatrix}$
-  - Tall $4 \times 3$: $\begin{bmatrix}1&2&3\\0&-6&-12\\0&0&-6\\0&0&0\end{bmatrix}$
-  - Rank-1 $3 \times 3$: $\begin{bmatrix}1&1&1\\0&0&0\\0&0&0\end{bmatrix}$
+  - Singular $3 \times 3$: $`\begin{bmatrix}1&2&3\\0&-3&-6\\0&0&0\end{bmatrix}`$
+  - Zero-pivot $3 \times 3$: $`\begin{bmatrix}1&2&3\\0&-6&-12\\0&0&-6\end{bmatrix}`$
+  - Tall $4 \times 3$: $`\begin{bmatrix}1&2&3\\0&-6&-12\\0&0&-6\\0&0&0\end{bmatrix}`$
+  - Rank-1 $3 \times 3$: $`\begin{bmatrix}1&1&1\\0&0&0\\0&0&0\end{bmatrix}`$
   - Random $10 \times 10$: identical upper-triangular exact-rational matrices on every realization.
 
 ### Section 3

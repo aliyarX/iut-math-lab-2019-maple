@@ -28,11 +28,11 @@ Set `Digits := 5;` (or observe the effect before and after changing `Digits`) an
 Use `restart;` before each system, store the equations in a set `sys`, and compute the exact rational solution with `solve(sys)`:
 
 1. **(5 pts)**
-   $$\begin{cases} x + y + z = 3 \\ 3z + 2y = 7 \\ x + 2y = 5 \end{cases}$$
+   $`\begin{cases} x + y + z = 3 \\ 3z + 2y = 7 \\ x + 2y = 5 \end{cases}`$
 2. **(5 pts)**
-   $$\begin{cases} 5x + 2y - 4z = -1 \\ 3x + y + z = \frac{27}{20} \\ x - 2y + z = -\frac{1}{20} \end{cases}$$
+   $`\begin{cases} 5x + 2y - 4z = -1 \\ 3x + y + z = \frac{27}{20} \\ x - 2y + z = -\frac{1}{20} \end{cases}`$
 3. **(5 pts)**
-   $$\begin{cases} 8x + y + z = 27 \\ y + z = 7 \\ 2x - y + z = 6 \end{cases}$$
+   $`\begin{cases} 8x + y + z = 27 \\ y + z = 7 \\ 2x - y + z = 6 \end{cases}`$
 
 ## Section 4: Integer Linear Programming with `Optimization[LPSolve]` (15 pts)
 

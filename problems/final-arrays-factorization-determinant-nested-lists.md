@@ -1,7 +1,7 @@
 # Final Exam: Array Bounds, Prime Factorization, Recursive Determinant, Matrix Row Ops & Nested-List Aggregations
 
-- **Source Worksheet:** `worksheets/lab15-arrays-factorization-determinant-nested-lists.mw`
-- **Companion Script:** `scripts/lab15-arrays-factorization-determinant-nested-lists.mpl`
+- **Source Worksheet:** `worksheets/final-arrays-factorization-determinant-nested-lists.mw`
+- **Companion Script:** `scripts/final-arrays-factorization-determinant-nested-lists.mpl`
 - **Course:** Maple Programming Lab (Instructor: Dr. Amir Hashemi, IUT)
 - **Topics:** `Array` index bounds (`op`, `evalb`), $p$-adic valuation (`irem`), prime divisors (`isprime`) and prime factorization, `LinearAlgebra` (`Matrix`, `SubMatrix`, `Determinant`), `subsop(... = NULL, ...)`, recursive cofactor expansion for determinants with `error` handling, custom row operations with `copy`, nested-list aggregations (`max`, `Digits`, `evalf`), and recursive integer partitions.
 

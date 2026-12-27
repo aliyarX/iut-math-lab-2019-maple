@@ -1,0 +1,5 @@
+# Treat .mpl as Maple source code
+*.mpl linguist-language=Maple
+
+# Collapse noisy XML diffs and exclude embedded plot XML from language stats
+*.mw -diff linguist-vendored

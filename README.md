@@ -96,18 +96,18 @@ iut-math-lab-maple/
 │   ├── lab01-evaluation-unapply-apply.md
 │   ├── ...
 │   ├── lab14-linear-independence-binary-ackermann-number-theory.md
-│   ├── midterm-<slug>.md
+│   ├── midterm-recurrences-number-theory-polynomials.md
 │   └── final-arrays-factorization-determinant-nested-lists.md
 ├── scripts/
 │   ├── lab01-evaluation-unapply-apply.mpl
 │   ├── ...
 │   ├── lab14-linear-independence-binary-ackermann-number-theory.mpl
-│   ├── midterm-<slug>.mpl
+│   ├── midterm-recurrences-number-theory-polynomials.mpl
 │   └── final-arrays-factorization-determinant-nested-lists.mpl
 └── worksheets/
     ├── lab01-evaluation-unapply-apply.mw
     ├── ...
     ├── lab14-linear-independence-binary-ackermann-number-theory.mw
-    ├── midterm-<slug>.mw
+    ├── midterm-recurrences-number-theory-polynomials.mw
     └── final-arrays-factorization-determinant-nested-lists.mw
 ```

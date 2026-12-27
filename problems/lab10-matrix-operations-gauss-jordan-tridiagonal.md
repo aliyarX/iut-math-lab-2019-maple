@@ -52,7 +52,13 @@ $$
 1. **(9 pts)** Write a procedure `f6(A)` that scans rows from bottom to top (`i` from `rd` to `1` `by -1`) and columns from `1` to `cd`, returning `i` as soon as it encounters any nonzero entry `A[i, j] <> 0`, or returning `0` if every entry of `A` is zero.
 2. **(3 pts)** Evaluate `f6(A)` on:
 
-$$A = \begin{bmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 0 & 0 & 0 \end{bmatrix}$$
+$$
+A = \begin{bmatrix}
+1 & 2 & 3 \\
+4 & 5 & 6 \\
+0 & 0 & 0
+\end{bmatrix}
+$$
 
 ## Section 7: Full Gauss-Jordan Elimination (`f7`) (22 pts)
 
@@ -74,7 +80,7 @@ Extend the Gaussian elimination procedure from Lab 09 into a Gauss-Jordan elimin
 
 ### Section 1
 
-* For $A = \begin{bmatrix}0&1&0\\0&0&1\\1&1&0\end{bmatrix}$, `f1(A)` returns **`[3, 1, 2]`**. *(Note: The source worksheet defines `f1` and `A` without evaluating `f1(A)` explicitly.)*
+* For $`A = \begin{bmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 1 & 1 & 0 \end{bmatrix}`$, `f1(A)` returns **`[3, 1, 2]`**. *(Note: The source worksheet defines `f1` and `A` without evaluating `f1(A)` explicitly.)*
 
 ### Section 2
 

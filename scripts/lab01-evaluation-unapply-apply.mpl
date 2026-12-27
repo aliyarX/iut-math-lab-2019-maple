@@ -1,6 +1,3 @@
-### `scripts/lab01-evaluation-unapply-apply.mpl`
-
-```maple
 # ==============================================================================
 # Lab 01: Evaluation Levels, Data Types, Variable Swapping, Names & Functions
 # Source: worksheets/lab01-evaluation-unapply-apply.mw (Maple 15.1)

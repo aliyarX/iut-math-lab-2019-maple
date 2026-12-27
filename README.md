@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="IUT Maple TA Course 2019 Banner" width="40%">
+</p>
+
 # Mathematics Laboratory Course — Maple Solutions & Problem Archive (IUT)
 
 A structured archive of Maple worksheets, standalone `.mpl` scripts, and English problem sets from the undergraduate **Mathematics Laboratory** course at **Isfahan University of Technology (IUT)**.
